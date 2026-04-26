@@ -1,0 +1,27 @@
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.db
+
+# Node
+node_modules/
+dist/
+.vite/
+.env
+
+# Maven
+.mvn/
+maven/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
